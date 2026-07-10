@@ -399,7 +399,7 @@ import { useRouter } from 'vue-router';
     })
     const getData = async () => {
         categories.value = await CategoryAPI.getCategory()
-        brands.value = await BrandAPI.getBrand()
+        brands.value = await BrandAPI.getBrandLists()
     }
 
     const variantRef = ref(null)

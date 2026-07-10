@@ -212,8 +212,8 @@ import SelectBox from '../../components/SelectBox.vue';
     
     const getData = async () => {
         categories.value = await CategoryAPI.getCategory()
-        const brandData = await BrandAPI.getBrand()
-        brands.value = brandData.data
+        const brandData = await BrandAPI.getBrandLists()
+        brands.value = brandData
     }
 
     const getProducts = async (page = 1) => {

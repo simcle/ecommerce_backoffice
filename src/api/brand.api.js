@@ -1,7 +1,14 @@
 import api from './axios'
 
+
+
 export const getBrand = async (params) => {
     const res = await api.get('/brands', {params})
+    return res.data.data
+}
+
+export const getBrandLists = async (params) => {
+    const res = await api.get('/brands/list', {params})
     return res.data.data
 }
 

@@ -63,6 +63,7 @@ import {
 const props = defineProps({
 	items: {
 		type: Array,
+    default: () => [],
 		required: true
 	},
 	modelValue: {
@@ -91,6 +92,7 @@ const wrapperRef = ref(null)
 const inputRef = ref(null)
 
 const selectedLabel = computed(() => {
+    if(!props.items) return null
   	const found = props.items.find(i => i._id === props.modelValue)
   	return found?.name || ''
 })
